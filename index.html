@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistem Kejohanan Olahraga</title>
+    <title>Sistem Kejohanan Olahraga | STORMS360</title>
     <script src="https://cdn.tailwindcss.com"></script>
 <style>
         /* CSS Biasa (Kekalkan) */
@@ -53,16 +53,48 @@
 </head>
 <body class="bg-gray-100 min-h-screen font-sans">
 
-    <div id="login-section" class="flex items-center justify-center min-h-screen bg-gray-100">
-        <div class="bg-white p-8 rounded-lg shadow-lg w-96">
-            <img src="storm.png" alt="Logo Storm" class="w-32 mx-auto mb-6">
-            <h2 class="text-2xl font-bold mb-6 text-center text-blue-800">Sistem Kejohanan Olahraga</h2>
-            <input type="password" id="pass-input" placeholder="Masukkan Kata Laluan" class="w-full p-3 border border-gray-300 rounded mb-4 focus:outline-none focus:ring-2 focus:ring-blue-50011">
-            <button onclick="login()" class="w-full bg-blue-600 text-white font-bold py-3 rounded hover:bg-blue-700 transition duration-200">Masuk</button>
-            <div class="mt-4 border-t pt-4">
-                <button onclick="bukaBorangDaftar()" class="w-full bg-green-500 text-white font-bold py-2 rounded hover:bg-green-600 transition duration-200">Daftar Peserta Baru</button>
+    <div id="login-section" class="flex items-center justify-center min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-blue-700 p-4">
+        <div class="w-full max-w-4xl grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+
+            <!-- KONTAINER KIRI: LOG MASUK ASAL -->
+            <div class="bg-white p-8 rounded-xl shadow-2xl flex flex-col justify-between">
+                <div>
+                    <img src="storm.png" alt="Logo Storm" class="w-28 mx-auto mb-4">
+                    <h2 class="text-2xl font-bold mb-6 text-center text-blue-800">Sistem Kejohanan Olahraga</h2>
+                    <input type="password" id="pass-input" placeholder="Masukkan Kata Laluan" class="w-full p-3 border border-gray-300 rounded mb-4 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <button onclick="login()" class="w-full bg-blue-600 text-white font-bold py-3 rounded hover:bg-blue-700 transition duration-200">Masuk</button>
+                    <div class="mt-4 border-t pt-4">
+                        <button onclick="bukaBorangDaftar()" class="w-full bg-green-500 text-white font-bold py-2 rounded hover:bg-green-600 transition duration-200">Daftar Peserta Baru</button>
+                    </div>
+                </div>
+                <p class="text-xs text-center mt-6 text-gray-500">SK Abang Gesa | Sistem Kejohanan Olahraga</p>
             </div>
-            <p class="text-xs text-center mt-4 text-gray-500">SK Abang Gesa | Sistem Kejohanan Olahraga</p>
+
+            <!-- KONTAINER KANAN: SISTEM STORMS360 BAHARU -->
+            <a href="https://skabanggesa.github.io/storms360" target="_blank" rel="noopener noreferrer" class="group bg-slate-900/90 hover:bg-slate-900 text-white p-8 rounded-xl shadow-2xl border border-sky-400/30 hover:border-sky-300 transition duration-200 flex flex-col justify-between text-center">
+                <div>
+                    <span class="inline-block bg-sky-500/20 text-sky-300 border border-sky-400/40 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                        Versi Naik Taraf Daripada STORM
+                    </span>
+
+                    <img src="storms360-logo.webp" alt="Logo STORMS360" class="w-40 mx-auto my-2 group-hover:scale-105 transition duration-200 drop-shadow-lg">
+
+                    <h3 class="text-2xl font-bold mt-3 text-white">STORMS360</h3>
+                    <p class="text-xs font-semibold text-sky-300 tracking-wide uppercase mt-1">Sports Tournament Management System</p>
+                    <p class="text-sm text-gray-300 mt-3 leading-relaxed">
+                        Klik kad ini untuk membuka sistem <strong class="text-white">STORMS360</strong> yang baharu di portal rasmi.
+                    </p>
+                </div>
+
+                <div class="mt-6">
+                    <div class="w-full bg-sky-500 group-hover:bg-sky-400 text-slate-950 font-bold py-3 px-4 rounded-lg transition duration-200 flex items-center justify-center gap-2">
+                        <span>Buka Sistem STORMS360</span>
+                        <span>&#8599;</span>
+                    </div>
+                    <p class="text-xs text-sky-300/80 mt-2">skabanggesa.github.io/storms360</p>
+                </div>
+            </a>
+
         </div>
     </div>
 
